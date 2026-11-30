@@ -63,6 +63,11 @@ jobs:
           mkdir -p output/docs
           cp -r docs/* output/
 
+      - name: Copy scripts to Output Root
+        run: |
+          mkdir -p output/bootstrap
+          cp -r bootstrap/* output/
+
       - name: Upload Artifacts for GitHub Pages
         uses: actions/upload-pages-artifact@v3
         with:
